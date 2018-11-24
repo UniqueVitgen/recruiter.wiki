@@ -26,5 +26,5 @@ https://weburoki.pro/angular-google-maps
 Видео как должно работать
 https://vimeo.com/302554279
 
-####Полезные ссылки: 
+#### Полезные ссылки: 
 http://blog.sodhanalibrary.com/2016/10/angular-2-directive-for-mouse-wheel.html#.W_kJmnUzZCU
