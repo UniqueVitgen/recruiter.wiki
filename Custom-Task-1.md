@@ -20,6 +20,7 @@ https://loiane.com/2017/08/how-to-add-bootstrap-to-an-angular-cli-project/
 https://weburoki.pro/angular-google-maps
 #### Примечание:
 Может не появиться карта, тогда пропишите стили agm-map `widht: 100%` `height:400px`
+api key для гугла: AIzaSyBP7-l4zKw-h45i2fUnBtC5GePrakCa7X4
 
 * Добавить директиву и события прокрутки мыши вверх/вниз на гугл мап
 
