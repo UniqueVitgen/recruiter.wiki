@@ -5,7 +5,7 @@ https://vimeo.com/302554404
 ##level 1
 * Добавить bootstrap
 
-####Полезные ссылки:
+#### Полезные ссылки:
 (Чтобы выполнить задания нужно их смотреть, иначе сложно будет)
 https://loiane.com/2017/08/how-to-add-bootstrap-to-an-angular-cli-project/
 
@@ -15,9 +15,9 @@ https://loiane.com/2017/08/how-to-add-bootstrap-to-an-angular-cli-project/
 ![](https://image.ibb.co/hPbsVV/autocomplete-google.png)
 
 ![](https://image.ibb.co/cdZXxA/autocomplete-in-action.png)
-####Полезные ссылки: 
+#### Полезные ссылки: 
 https://weburoki.pro/angular-google-maps
-####Примечание:
+#### Примечание:
 Может не появиться карта, тогда пропишите стили agm-map `widht: 100%` `height:400px`
 
 * Добавить директиву и события прокрутки мыши вверх/вниз на гугл мап
