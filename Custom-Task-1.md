@@ -30,3 +30,14 @@ https://vimeo.com/302554279
 
 #### Полезные ссылки: 
 http://blog.sodhanalibrary.com/2016/10/angular-2-directive-for-mouse-wheel.html#.W_kJmnUzZCU
+
+## Level 2
+* Разбить на компоненты страницу
+
+![](https://i.ibb.co/D5CXCDX/lesson2-1.jpg)
+
+1 - это компонент гугл инпут.
+2 - гугл мапс
+
+* Построить взаимодействия через @Input() @Output() параметы, можно использовать как пример:
+![](https://i.ibb.co/89WG4bp/level2-code.png)
