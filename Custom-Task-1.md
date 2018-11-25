@@ -136,3 +136,4 @@ WeatherForecastResponse
 ```
 
 * Отобразить список прогнозов с помощью mat-card и mat-table, как показано на видео. 
+https://stackblitz.com/angular/dnbermjydavk?file=app%2Ftable-overview-example.html
